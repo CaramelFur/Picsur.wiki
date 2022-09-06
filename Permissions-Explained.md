@@ -30,7 +30,7 @@ When this permission is granted, the user can keep on refreshing their token as 
 
 When a user has this permission, he is able to register new users. Most often granted to the guest user.
 
-# Settings
+# Settings Permissions
 
 ## Settings
 
@@ -40,7 +40,7 @@ The settings permission allows the user to modify their own settings, and also v
 
 This permission allows to user to create long lasting api keys, to easily use the backend from other services.
 
-# Admin
+# Admin Permissions
 
 ## Image
 
